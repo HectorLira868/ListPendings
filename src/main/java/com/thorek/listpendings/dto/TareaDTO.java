@@ -1,4 +1,4 @@
-package com.thorek.listpendings;
+package com.thorek.listpendings.dto;
 
 import lombok.Data;
 
